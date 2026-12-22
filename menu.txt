@@ -1,0 +1,197 @@
+// BI'HATIRA MENÜ DOSYASI
+// Bu dosyayı değiştirip kaydettiğinde menü 1-10 dakika içinde güncellenir.
+//
+// NASIL YAZILIR:
+//   # Başlık             -> yeni bölüm. Üstteki başlık çubuğu bu sırayla oluşur.
+//   > Not                -> bölümün altındaki siyah not kutusu (isteğe bağlı)
+//   Ürün | Fiyat | Açıklama        -> ürün (açıklama isteğe bağlı)
+//   Ürün | Fiyat | Açıklama | acılı -> "Acılı" etiketi çıkar
+//   + Ekstra | Fiyat     -> bölüm sonunda küçük ekstra satırı
+//   ! Yazı               -> en alttaki bilgi notu
+//   // ile başlayan satırlar görünmez (açıklama içindir)
+//
+// İPUÇLARI:
+//   - Fiyata sadece sayı yaz, "TL" otomatik eklenir. Örnek: 620
+//   - Bölümleri yer değiştirmek için "# Başlık" satırını altındaki ürünlerle birlikte taşı.
+//   - Fotoğraflar ürün adına bağlıdır. Ürün adını değiştirirsen fotoğrafı kaybolabilir.
+
+# Serpme Kahvaltı
+2 Kişilik Serpme Kahvaltı | 1100 kişi başı | Sahanda yumurta, menemen, sucuk, beyaz peynir, kaşar peynir, tulum peynir, hellim peynir, pişi, dana sosis, patates kızartması, sigara böreği, soğan halkası, siyah ve yeşil zeytin, acuka, girit ezmesi, tereyağı, bal, reçel, helva, hindi füme, kuru domates, ceviz, incir, marine edilmiş mantar, çilek reçeli, çikolata, çeri domates, salatalık, mevsim yeşillikleri, mevsim meyveleri, simit, ekmek ve çay.
+
+# Kahvaltı Tabakları
+Klasik | 600 | Ekmek üzerinde iki adet çırpılmış yumurta, çikolata, tulum, kaşar, beyaz peynir. Salata, çeri domates, siyah ve yeşil zeytin eşliğinde.
+Mantar Trüflü | 700 | Ekmek üzerinde iki adet çırpılmış yumurta, sotelenmiş mantar, karamelize soğan, gravyer peyniri ve özel mantar sosu. Salata, siyah ve yeşil zeytin eşliğinde.
+Sucuk ve Hellim Peynirli | 700 | Ekmek üzerinde iki adet çırpılmış yumurta, sucuk, hellim peyniri, gravyer peyniri ve ajvar sosu. Salata, siyah ve yeşil zeytin eşliğinde.
+Avokado ve Beyaz Peynir | 700 | Ekmek üzerinde iki adet çırpılmış yumurta, avokado, beyaz peynir, çeri domates, otlu labne ve gravyer peyniri. Salata, siyah ve yeşil zeytin eşliğinde.
+Pesto ve Labne | 600 | Ekmek üzerinde iki adet çırpılmış yumurta, çıtır patates, otlu labne, gravyer peyniri ve pesto sosu. Salata, siyah ve yeşil zeytin eşliğinde.
+
+# Hamburgerler
+> Hamburgerlerde menü fiyatı (patates ve içecek) +100 TL'dir
+Class Smash | 620 | Class sos, double cheddar peyniri, turşu, double köfte (140 gr)
+Smoked Smash | 620 | Barbekü sos, karamelize soğan, füme kaburga, isli çerkes peyniri, double köfte (140 gr)
+Carlo Smash | 620 | Carlo sos, double cheddar peyniri, turşu, soğan, double köfte (140 gr)
+Red Smash | 620 | Red sos, double cheddar peyniri, jalapeno, karamelize soğan, double köfte (140 gr) | acılı
+Köri Smash | 620 | Köri sos, double cheddar peyniri, karamelize soğan, double köfte (140 gr)
+Mush Smash | 620 | Mush sos, double cheddar peyniri, sote mantar, karamelize soğan, double köfte (140 gr)
+
+# Pizzalar
+> Pizza yanında 1 adet içecek +80 TL'dir
+Margherita | 600 | Domates sos, mozzarella, suda mozzarella, taze fesleğen, pesto sos
+Formaggio (4 Peynirli) | 700 | Beşamel sos, mozzarella, danish blue, isli çerkez peyniri, parmesan, pesto sos, roka
+İstiridye Mantarlı | 700 | Beşamel sos, istiridye mantarı, kültür mantarı, kuru domates, biberiye, kekik
+Barbekü Tavuklu | 700 | Beşamel sos, tavuk, barbekü sos, mor soğan
+Pepperoni (Sucuklu) | 750 | Domates sos, mozzarella, dana sucuk, acı bal, fesleğen, reyhan, ceviz, parmesan
+Fümeli | 800 | Domates sos, mozzarella, mantar, dana füme, parmesan, roka, pesto sos
+Sebzeli | 700 | Domates sos, mozzarella, çeri domates, kapya biber, yeşil biber, mantar, zeytin, fesleğen, taze kekik
+Karışık | 750 | Domates sos, mozzarella, dana sucuk, dana sosis, mantar, mısır, zeytin, köy biberi
+
+# Cajun
+> Burger ve Cajun tavuklarda menü fiyatı (patates ve içecek) +100 TL'dir
+Cajun Burger | 450 | Çıtır cajun tavuk parçaları, cheddar peyniri, meat sos, iceberg, carlo sos, turşu
+Acılı Cajun Burger | 450 | Çıtır cajun tavuk parçaları, cheddar peyniri, sriracha sos, jalapeno biberi, iceberg, carlo sos | acılı
+BBQ Burger | 450 | Çıtır cajun tavuk parçaları, cheddar peyniri, chipotle sos, iceberg, carlo sos, turşu | acılı
+Köri Cajun Burger | 450 | Çıtır cajun tavuk parçaları, köri sos, iceberg, sarımsaklı mayonez, turşu
+Cajun Tavuk Sepeti | 450 | Çıtır cajun tavuk parçaları
+
+# Pizza Tostlar
+3 Peynirli Tost | 450 | Pizza hamuru arasında mozzarella, beyaz peynir, isli çerkez peyniri ve pesto sos. Çıtır patates ve salata eşliğinde.
+Sucuklu Kaşarlı Tost | 450 | Pizza hamuru arasında sucuk, eriyen mozzarella peyniri, közlenmiş biberli ajvar sosu ve pesto sosu. Çıtır patates ve salata eşliğinde.
+Mozzarella (Kaşar) Tost | 400 | Pizza hamuru arasında eriyen mozzarella peyniri. Çıtır patates ve salata eşliğinde.
+
+# Pizza Sandviçler
+Cajun Sandviç | 450 | Pizza hamuru arasında 200 gr çıtır tavuk, cheddar, turşu ve carlo sos
+Fümeli | 550 | Pizza hamuru arasında füme, mozzarella, domates, roka ve pesto sos
+Sade | 400 | Pizza hamuru arasında mozzarella, domates, roka ve pesto sos
+
+# Salatalar
+Tavuklu Salata | 500 | Patlıcan beğendi, sotelenmiş tavuk göğsü, taze marul, roka, lolorosso, dereotu, salatalık ve çeri domates; susam ve soya sosuyla
+Köfteli Salata | 700 | Pancarlı humus, 150 g köfte, taze marul, roka, maydanoz, çeri domates, salatalık, közlenmiş kapya biber, soğan turşusu ve çıtır nohut
+
+# Kahveler
+Espresso | 180
+Americano | 250 | 355 ml
+Filtre Kahve | 250 | 355 ml
+Latte | 280 | 355 ml
+Cappuccino | 310 | 355 ml
+Flat White | 330 | 355 ml
+Cortado | 330 | 355 ml
+Mocha | 330 | 355 ml
+White Chocolate Mocha | 330 | 355 ml
+Caramel Macchiato | 330 | 355 ml
+Vanilyalı Latte | 330 | 355 ml
+Pikan Cevizli Kahve | 330 | 355 ml
+Cookies Caramel Latte | 330 | 355 ml
+Chai Tea Latte | 330 | 355 ml
+Pumpkin Spice | 330 | 355 ml
+Türk Kahvesi | 200
+Türk Kahvesi (Duble) | 240
+
+# Soğuk Kahveler
+Ice Americano | 250 | 355 ml
+Ice Latte | 280 | 355 ml
+Ice Mocha | 330 | 355 ml
+Ice White Mocha | 330 | 355 ml
+Ice Vanilya Latte | 330 | 355 ml
+Ice Cookies Caramel | 330 | 355 ml
+Ice Pikan Cevizli | 330 | 355 ml
+Ice Karamel Macchiato | 330 | 355 ml
+Ice Chai Tea Latte | 330 | 355 ml
+
+# Kış Efsaneleri
+Salep | 330
+Sıcak Çikolata | 330
+Zencefilli Sıcak Limonata | 330
+
+# Sıcak İçecekler
+Kupa Çay | 130
+
+# Limonatalar
+Sade | 250 | Limon, taze limon suyu, şeker kamışı şurubu
+Çilekli | 270 | Limon, çilek püresi, taze limon suyu, şeker kamışı şurubu
+Naneli | 270 | Limon, taze nane, taze limon suyu, şeker kamışı şurubu
+Dark Night | 270 | Böğürtlen, limonata
+
+# Milkshake
+Browni Shake | 300 | Süt, çikolata, brownie, dondurma, çikolata sosu
+Çilekli | 300 | Süt, çilek püresi, dondurma, şeker kamışı şurubu
+Cookies Caramel | 300 | Süt, cookie parçaları, dondurma, karamel
+Fıstıklı | 300
+
+# Frozen
+Yeşil Elmalı | 300
+Kırmızı | 300 | Vişne suyu, dondurma
+
+# Protein Drinks
+Vanilyalı | 300 | Protein, süt, vanilya, espresso, şeker kamışı şurubu
+Biscuit | 300 | Protein, süt, bisküvi, espresso, şeker kamışı şurubu
+
+# Smoothie
+Çilek | 300
+Böğürtlen | 300
+Mango | 300
+Yaban Mersini | 300
+
+# Special Drink
+Cool Lime | 250
+Hibiscus | 250
+Sakura | 290
+Kuzu Kulağı | 290
+Ice Tiramisu | 300 | Vanilyalı dondurma, labne, granül kahve
+
+# Boba
+Kratos | 300 | Çikolata, çilek, karamel aromalı
+Ocean | 300 | Süt, yaban mersini, beyaz çikolata, portakal aromalı
+Blueberry | 300 | Yaban mersini, sprite
+Sunset | 300 | Mango, beyaz çikolata, limon
+Night Star | 300 | Limonata, beyaz çikolata, hindistan cevizi
+
+# Matcha
+Çilek | 350 | Çilek püresi, matcha, süt, buz, şeker kamışı şurubu
+Mango | 350 | Mango püresi, matcha, süt, buz, şeker kamışı şurubu
+
+# Bitki Çayları
+Yeşil Çay | 300
+Nane Limon | 300
+Energic Fruits | 300 | Hibiscus, böğürtlen, yaban mersini, kuşburnu, elma, çilek, portakal, gül
+Linden Mix | 300 | Ihlamur, tarçın, karanfil, kırmızı elma
+Rooibos Vanilla | 300
+
+# Soğuk İçecekler
+Cola, Sprite | 170 | 330 ml kutu
+Ice Tea | 170 | Mango, limon, şeftali
+Soda | 130
+Meyveli Soda | 170
+Churchill | 200
+Soda-Limon | 170
+Su | 55
+
+# Tatlılar
+Waffle | 600
+Pasta Çikolata | 550
+Rubby | 550
+Karamel Pasta | 550
+Browni | 450 | Beyaz çikolatalı
+Dondurmalı Browni | 600
+Kruvasan | 550 | Çikolatalı kruvasan, Lotus kruvasan
+Sarma | 580
+Churros | 450
+Çilekli Çikolatalı Kup | 530
+Orman Meyveli Kup | 480
+Çilekli Kup | 490
+Fıstıklı Kup | 480
+Cheesecake | 480 | Frambuazlı veya Lotus
+Tiramisu | 480
+San Sebastian | 400
+Cookie | 150
++ Extra çikolata | 150
++ Extra (fındık, fıstık vb.) | 50
+
+# Kasa Önü
+Paket Kurabiye | 150
+Kuru Meyve | 200
+
+// ALT BİLGİ
+! Ekstra şurup veya ekstra shot espresso: +15 TL
+! Laktozsuz süt tercihi: +10 TL
+! Kutu içecekler 330 ml'dir. Fiyatlarımıza KDV dahildir.
+! Menü 18.12.2026 tarihinde güncellenmiştir.
