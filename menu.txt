@@ -16,7 +16,7 @@
 //   - Fotoğraflar ürün adına bağlıdır. Ürün adını değiştirirsen fotoğrafı kaybolabilir.
 
 # Serpme Kahvaltı
-2 Kişilik Serpme Kahvaltı | 1100 kişi başı | Sahanda yumurta, menemen, sucuk, beyaz peynir, kaşar peynir, tulum peynir, hellim peynir, pişi, dana sosis, patates kızartması, sigara böreği, soğan halkası, siyah ve yeşil zeytin, acuka, girit ezmesi, tereyağı, bal, reçel, helva, hindi füme, kuru domates, ceviz, incir, marine edilmiş mantar, çilek reçeli, çikolata, çeri domates, salatalık, mevsim yeşillikleri, mevsim meyveleri, simit, ekmek ve çay.
+2 Kişilik Serpme Kahvaltı | 1100 kişi başı | Sahanda yumurta, menemen, sucuk, beyaz peynir, kaşar peyniri, tulum peyniri, hellim peyniri, pişi, dana sosis, patates kızartması, sigara böreği, soğan halkası, siyah ve yeşil zeytin, acuka, girit ezmesi, tereyağı, bal, reçel, helva, hindi füme, kuru domates, ceviz, incir, marine edilmiş mantar, çilek reçeli, çikolata, çeri domates, salatalık, mevsim yeşillikleri, mevsim meyveleri, simit, ekmek ve çay.
 
 # Kahvaltı Tabakları
 Klasik | 600 | Ekmek üzerinde iki adet çırpılmış yumurta, çikolata, tulum, kaşar, beyaz peynir. Salata, çeri domates, siyah ve yeşil zeytin eşliğinde.
@@ -28,7 +28,7 @@ Pesto ve Labne | 600 | Ekmek üzerinde iki adet çırpılmış yumurta, çıtır
 # Hamburgerler
 > Hamburgerlerde menü fiyatı (patates ve içecek) +100 TL'dir
 Class Smash | 620 | Class sos, double cheddar peyniri, turşu, double köfte (140 gr)
-Smoked Smash | 620 | Barbekü sos, karamelize soğan, füme kaburga, isli çerkes peyniri, double köfte (140 gr)
+Smoked Smash | 620 | Barbekü sos, karamelize soğan, füme kaburga, isli çerkez peyniri, double köfte (140 gr)
 Carlo Smash | 620 | Carlo sos, double cheddar peyniri, turşu, soğan, double köfte (140 gr)
 Red Smash | 620 | Red sos, double cheddar peyniri, jalapeno, karamelize soğan, double köfte (140 gr) | acılı
 Köri Smash | 620 | Köri sos, double cheddar peyniri, karamelize soğan, double köfte (140 gr)
@@ -112,7 +112,7 @@ Naneli | 270 | Limon, taze nane, taze limon suyu, şeker kamışı şurubu
 Dark Night | 270 | Böğürtlen, limonata
 
 # Milkshake
-Browni Shake | 300 | Süt, çikolata, brownie, dondurma, çikolata sosu
+Brownie Shake | 300 | Süt, çikolata, brownie, dondurma, çikolata sosu
 Çilekli | 300 | Süt, çilek püresi, dondurma, şeker kamışı şurubu
 Cookies Caramel | 300 | Süt, cookie parçaları, dondurma, karamel
 Fıstıklı | 300
@@ -170,8 +170,8 @@ Waffle | 600
 Pasta Çikolata | 550
 Rubby | 550
 Karamel Pasta | 550
-Browni | 450 | Beyaz çikolatalı
-Dondurmalı Browni | 600
+Brownie | 450 | Beyaz çikolatalı
+Dondurmalı Brownie | 600
 Kruvasan | 550 | Çikolatalı kruvasan, Lotus kruvasan
 Sarma | 580
 Churros | 450
@@ -183,8 +183,8 @@ Cheesecake | 480 | Frambuazlı veya Lotus
 Tiramisu | 480
 San Sebastian | 400
 Cookie | 150
-+ Extra çikolata | 150
-+ Extra (fındık, fıstık vb.) | 50
++ Ekstra çikolata | 150
++ Ekstra (fındık, fıstık vb.) | 50
 
 # Kasa Önü
 Paket Kurabiye | 150
